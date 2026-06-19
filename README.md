@@ -1,6 +1,3 @@
-Here's a polished, professional `README.md` for your **Neural Darwinism Evolution** notebook:
-
-```markdown
 # 🧠 Neural Darwinism: 3D Physics Agent Evolution & Real-Time Brain Autopsy
 
 **Evolve neural networks through genetic algorithms in a 3D ecosystem where herbivores and predators co-evolve without backpropagation.**
